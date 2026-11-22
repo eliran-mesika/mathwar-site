@@ -391,8 +391,9 @@ h1 {
 }
 
 .gameplay-grid .proof-shot img {
+  display: block;
   height: auto;
-  aspect-ratio: 1242 / 2688;
+  aspect-ratio: 9 / 19.5;
   object-fit: contain;
   object-position: top center;
 }
@@ -650,3 +651,45 @@ h1 {
 .gameplay-grid .proof-shot a { display: block; }
 .gameplay-grid .proof-shot a:focus-visible { outline: 3px solid var(--cyan); outline-offset: -3px; }
 .gameplay-grid .proof-shot figcaption { min-height: 0; padding: 12px 16px; }
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: 40px;
+}
+
+.learning-grid .hero-trailer {
+  grid-area: auto;
+  min-width: 0;
+}
+
+.learning-grid h2 {
+  max-width: 18ch;
+  margin-bottom: 16px;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.05;
+}
+
+.learning-grid p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+
+@media (max-width: 760px) {
+  .learning-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .gameplay-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .gameplay-grid .proof-shot figcaption {
+    padding: 9px 11px;
+    font-size: 0.875rem;
+  }
+}
