@@ -1,0 +1,16 @@
+{
+  "title": "בלוג BrainMarshal",
+  "home": "https://brainmarshal.mesikalabs.com/he/blog/",
+  "items": [
+    {
+      "title": "פחות דפי עבודה, יותר קרבות חשבון",
+      "url": "https://brainmarshal.mesikalabs.com/he/blog/math-practice-with-battles/",
+      "date": "2026-05-31",
+      "app": "BrainMarshal",
+      "category": "משחק ללימוד חשבון",
+      "summary": "רשימת פיתוח על שערי החשבון, גיוס החיילים והדרך להפוך תרגול חשבון קצר למשחק.",
+      "image": "https://brainmarshal.mesikalabs.com/assets/screenshots/build-84/hero-selection.webp",
+      "imageAlt": "המפקד במסך בחירת הגיבורים"
+    }
+  ]
+}
