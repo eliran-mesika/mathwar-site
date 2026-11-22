@@ -16,7 +16,7 @@
   <link rel="alternate" type="application/json" href="version.json">
   <link rel="icon" href="assets/mathwar-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/mathwar-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=20260915clean">
+  <link rel="stylesheet" href="assets/site.css?v=20261122trailer">
 </head>
 <body>
   <header class="shell nav">
@@ -36,9 +36,25 @@
   <main>
     <section class="hero">
       <div class="shell hero-grid">
-        <div>
+        <div class="hero-title">
           <p class="eyebrow">BrainMarshal · Available on Android</p>
           <h1>Arcade math with a squad on the line.</h1>
+        </div>
+        <figure class="hero-trailer">
+          <div class="hero-trailer-screen">
+            <video id="hero-gameplay-video" controls playsinline preload="none"
+              width="1280" height="720" poster="assets/gameplay/brainmarshal-trailer-84.jpg"
+              aria-label="BrainMarshal gameplay trailer" aria-describedby="hero-trailer-caption">
+              <source src="assets/gameplay/brainmarshal-trailer-84.mp4" type="video/mp4">
+              <a href="assets/gameplay/brainmarshal-trailer-84.mp4">Download the gameplay trailer</a>
+            </video>
+            <button class="hero-trailer-play" type="button" aria-controls="hero-gameplay-video" hidden>
+              <span class="hero-trailer-play-icon" aria-hidden="true"></span> Watch gameplay
+            </button>
+          </div>
+          <figcaption id="hero-trailer-caption">Solve a math gate, recruit soldiers, and see all three heroes in action. Play in English or Hebrew.</figcaption>
+        </figure>
+        <div class="hero-details">
           <p class="lede">BrainMarshal turns arithmetic into route decisions: choose gates, grow or lose soldiers, survive pressure waves, and see every answer change the run immediately.</p>
           <div class="game-stats" aria-label="BrainMarshal gameplay highlights">
             <span>Hero choices</span>
@@ -50,10 +66,6 @@
             <a class="button secondary" href="#download">iPhone and iPad status</a>
           </div>
         </div>
-        <figure class="current-preview">
-          <img src="assets/screenshots/2026-09-15/01-level-selection.webp" alt="BrainMarshal training selection with six illustrated skill levels" width="1242" height="2688" fetchpriority="high">
-          <figcaption>Training selection · Current game screen</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -180,5 +192,23 @@
       </nav>
     </div>
   </footer>
+  <script>
+    const trailer = document.querySelector("#hero-gameplay-video");
+    const trailerPlay = document.querySelector(".hero-trailer-play");
+    if (trailer && trailerPlay) {
+      trailer.controls = false;
+      trailerPlay.hidden = false;
+      trailerPlay.addEventListener("click", async () => {
+        trailer.controls = true;
+        trailerPlay.hidden = true;
+        trailer.focus();
+        try {
+          await trailer.play();
+        } catch {
+          // Native controls remain available if playback is blocked.
+        }
+      });
+    }
+  </script>
 </body>
 </html>
