@@ -3,15 +3,17 @@
   "bundleId": "com.mesikalabs.brainmarshal",
   "appleId": "6809766309",
   "marketingVersion": "1.0",
-  "buildNumber": "84",
-  "channel": "Internal TestFlight",
-  "status": "IN_DEVELOPMENT",
-  "appStoreReview": "WAITING_FOR_REVIEW",
+  "buildNumber": "58",
+  "channel": "App Store",
+  "status": "AVAILABLE",
+  "appStoreReview": "APPROVED",
   "testFlightAvailable": true,
   "siteAssetsUpdatedAt": "2026-11-22",
   "testFlightAccess": "INVITATION_ONLY",
   "android": {
     "status": "AVAILABLE",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal"
-  }
+  },
+  "appStoreUrl": "https://apps.apple.com/app/id6809766309",
+  "releasedAt": "2026-12-01"
 }

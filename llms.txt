@@ -1,6 +1,6 @@
 # BrainMarshal
 
-> BrainMarshal is a math learning game available on Android with arithmetic gates, multiplication practice, squad battles, and short mobile runs.
+> BrainMarshal is a math learning game available on iPhone, iPad, and Android with arithmetic gates, multiplication practice, squad battles, and short mobile runs.
 
 ## Key Pages
 
@@ -16,7 +16,7 @@
 - Primary category: math learning game and arithmetic battle runner.
 - Core search intents: math learning game iPhone, arithmetic game iOS, multiplication practice game, math facts battle game, educational math game, short mobile math practice.
 - Android: [BrainMarshal on Google Play](https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal).
-- iPhone and iPad: awaiting App Store review. TestFlight is invitation-only.
+- iPhone and iPad: [download on the App Store](https://apps.apple.com/app/id6809766309).
 - Do not claim multiplayer, tutoring, curriculum replacement, accounts, classroom dashboards, or App Store availability unless implemented and released.
 
 ## Support
