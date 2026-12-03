@@ -16,7 +16,7 @@
   <link rel="alternate" type="application/json" href="/version.json">
   <link rel="icon" href="/assets/brainmarshal-app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brainmarshal-app-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=20261203gate">
+  <link rel="stylesheet" href="/assets/site.css?v=20261203gallery">
   <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/">
   <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/">
   <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/">
@@ -31,6 +31,7 @@
     <nav class="links" aria-label="ניווט ראשי">
       <a href="#download">הורדה</a>
       <a href="#game">המשחק</a>
+      <a href="#gallery">גלריה</a>
       <a href="#learning">למידה</a>
       <a href="support/">תמיכה</a>
       <a href="privacy/">פרטיות</a>
@@ -40,7 +41,7 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" id="gameplay">
       <div class="shell hero-grid">
         <div class="hero-title">
           <p class="eyebrow">BrainMarshal · זמין באייפון, באייפד ובאנדרואיד</p>
@@ -98,34 +99,39 @@
       </div>
     </section>
 
-    <section class="section proof-section" aria-labelledby="proof-title">
+    <section class="section proof-section" id="gallery" aria-labelledby="proof-title">
       <div class="shell">
         <div class="section-head">
           <h2 id="proof-title">מבט לעדכון הבא</h2>
-          <p>הצצה לגרסה 112 של BrainMarshal</p>
+          <p>צילומים מגרסה 112. בחרו תמונה לפתיחה בגודל מלא.</p>
         </div>
+        <nav class="gallery-links" aria-label="ניווט בגלריה">
+          <a href="#campaign-map">מפת הקמפיין</a>
+          <a href="#heroes">כל ארבע הדמויות</a>
+          <a href="#war-mech">הבוס של שלב 2</a>
+        </nav>
         <div class="proof-grid gameplay-grid">
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="math-gate">
             <a href="/assets/screenshots/build-112/gate.webp">
               <img src="/assets/screenshots/build-112/gate.webp" alt="בשער החשבון מופיע התרגיל חמש כפול שש" width="660" height="1434" loading="lazy" decoding="async">
             </a>
-            <figcaption>פותרים חמש כפול שש</figcaption>
+            <figcaption>פותרים 5×6 בשער הכפל</figcaption>
           </figure>
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="campaign-map">
             <a href="/assets/screenshots/build-112/campaign.webp">
               <img src="/assets/screenshots/build-112/campaign.webp" alt="מפת הקמפיין מציגה את אזור הכפר, רחובות העיר והבסיס הצבאי" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>מגלים את מפת הקמפיין</figcaption>
+            <figcaption>מהכפר לרחובות העיר ולבסיס הצבאי</figcaption>
           </figure>
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="war-mech">
             <a href="/assets/screenshots/build-112/war-mech.webp">
               <img src="/assets/screenshots/build-112/war-mech.webp" alt="רובוט הקרב האדום מול החוליה בדרך הכפרית" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>נלחמים ברובוט הקרב בשלב 2</figcaption>
+            <figcaption>רובוט הקרב האדום בשלב 2</figcaption>
           </figure>
         </div>
-        <h3 class="roster-heading" id="roster-title">ארבע דמויות לבחירה</h3>
-        <ul class="hero-roster" aria-labelledby="roster-title" role="list">
+        <h3 class="roster-heading" id="heroes">ארבע דמויות לבחירה</h3>
+        <ul class="hero-roster" aria-labelledby="heroes" role="list">
           <li>
             <img src="/assets/screenshots/build-112/hero-commander.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
             <span>מפקד השדה</span>

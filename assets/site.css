@@ -754,3 +754,22 @@ h1 {
     font-size: 0.875rem;
   }
 }
+
+
+.gallery-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  max-width: 850px;
+  margin: 0 auto 12px;
+}
+
+.gallery-links a {
+  padding-block: 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#gameplay, #gallery, #campaign-map, #heroes, #war-mech {
+  scroll-margin-top: 104px;
+}

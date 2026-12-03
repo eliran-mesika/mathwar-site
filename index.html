@@ -16,7 +16,7 @@
   <link rel="alternate" type="application/json" href="version.json">
   <link rel="icon" href="assets/brainmarshal-app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/brainmarshal-app-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=20261203gate">
+  <link rel="stylesheet" href="assets/site.css?v=20261203gallery">
   <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/">
   <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/">
   <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/">
@@ -31,6 +31,7 @@
     <nav class="links" aria-label="Primary navigation">
       <a href="#download">Download</a>
       <a href="#game">Game</a>
+      <a href="#gallery">Gallery</a>
       <a href="#learning">Learning</a>
       <a href="support/">Support</a>
       <a href="privacy/">Privacy</a>
@@ -40,7 +41,7 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero" id="gameplay">
       <div class="shell hero-grid">
         <div class="hero-title">
           <p class="eyebrow">BrainMarshal · Available on iPhone, iPad, and Android</p>
@@ -96,34 +97,39 @@
       </div>
     </section>
 
-    <section class="section proof-section" aria-labelledby="proof-title">
+    <section class="section proof-section" id="gallery" aria-labelledby="proof-title">
       <div class="shell">
         <div class="section-head">
           <h2 id="proof-title">Inside the next update</h2>
-          <p>BrainMarshal build 112 preview</p>
+          <p>Captured in preview build 112. Select a screenshot to open it at full size.</p>
         </div>
+        <nav class="gallery-links" aria-label="Gallery sections">
+          <a href="#campaign-map">Campaign map</a>
+          <a href="#heroes">All four heroes</a>
+          <a href="#war-mech">Level 2 boss</a>
+        </nav>
         <div class="proof-grid gameplay-grid">
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="math-gate">
             <a href="assets/screenshots/build-112/gate.webp">
               <img src="assets/screenshots/build-112/gate.webp" alt="A math gate asks for the answer to 5 × 6" width="660" height="1434" loading="lazy" decoding="async">
             </a>
-            <figcaption>Solve 5 × 6</figcaption>
+            <figcaption>Solve 5 × 6 at the multiplication gate</figcaption>
           </figure>
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="campaign-map">
             <a href="assets/screenshots/build-112/campaign.webp">
               <img src="assets/screenshots/build-112/campaign.webp" alt="The campaign map shows the countryside, city streets and military base" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>Explore the campaign map</figcaption>
+            <figcaption>Follow the map from the countryside to the city and military base</figcaption>
           </figure>
-          <figure class="proof-shot">
+          <figure class="proof-shot" id="war-mech">
             <a href="assets/screenshots/build-112/war-mech.webp">
               <img src="assets/screenshots/build-112/war-mech.webp" alt="The red War Mech faces the squad on the forest road" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>Face the Level 2 War Mech</figcaption>
+            <figcaption>Meet the red War Mech in Level 2</figcaption>
           </figure>
         </div>
-        <h3 class="roster-heading" id="roster-title">Four playable heroes</h3>
-        <ul class="hero-roster" aria-labelledby="roster-title" role="list">
+        <h3 class="roster-heading" id="heroes">Four playable heroes</h3>
+        <ul class="hero-roster" aria-labelledby="heroes" role="list">
           <li>
             <img src="assets/screenshots/build-112/hero-commander.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
             <span>Field Commander</span>
