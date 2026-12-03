@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BrainMarshal - Arcade Math Runner on Android</title>
-  <meta name="description" content="BrainMarshal is an arcade math runner available on iPhone, iPad, and Android where arithmetic gates shape your squad before each fight. Built for readable, high-energy practice.">
+  <title>BrainMarshal | Math Runner for iPhone, iPad and Android</title>
+  <meta name="description" content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android.">
   <meta property="og:title" content="BrainMarshal - Arcade Math Runner">
-  <meta property="og:description" content="Arithmetic gates, growing squads, readable mobile numbers, and short high-energy runs.">
+  <meta property="og:description" content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://brainmarshal.mesikalabs.com/">
-  <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/gameplay/brainmarshal-trailer-84.jpg">
-  <meta property="og:image:alt" content="BrainMarshal multiplication gate with the correct answer and squad reward">
+  <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/gameplay/brainmarshal-gate-112.jpg">
+  <meta property="og:image:alt" content="The Forest Archer’s squad of five faces a 5 × 6 math gate">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://brainmarshal.mesikalabs.com/">
   <link rel="alternate" type="application/json" href="version.json">
   <link rel="icon" href="assets/brainmarshal-app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/brainmarshal-app-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=20261122media">
+  <link rel="stylesheet" href="assets/site.css?v=20261203gate">
   <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/">
   <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/">
   <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/">
@@ -44,43 +44,40 @@
       <div class="shell hero-grid">
         <div class="hero-title">
           <p class="eyebrow">BrainMarshal · Available on iPhone, iPad, and Android</p>
-          <h1>Arcade math with a squad on the line.</h1>
+          <h1>One answer can grow your squad.</h1>
         </div>
-        <figure class="hero-trailer">
-          <div class="hero-trailer-screen">
-            <video id="hero-gameplay-video" controls playsinline preload="none"
-              width="1280" height="720" poster="assets/gameplay/brainmarshal-trailer-84.jpg"
-              aria-label="BrainMarshal gameplay trailer" aria-describedby="hero-trailer-caption">
-              <source src="assets/gameplay/brainmarshal-trailer-84.mp4" type="video/mp4">
-              <a href="assets/gameplay/brainmarshal-trailer-84.mp4">Download the gameplay trailer</a>
-            </video>
-            <button class="hero-trailer-play" type="button" aria-controls="hero-gameplay-video" hidden>
-              <span class="hero-trailer-play-icon" aria-hidden="true"></span> Watch gameplay
-            </button>
-          </div>
-          <figcaption id="hero-trailer-caption">Solve a math gate, recruit soldiers, and see all three heroes in action. Play in English or Hebrew.</figcaption>
-        </figure>
         <div class="hero-details">
-          <p class="lede">BrainMarshal turns arithmetic into route decisions: choose gates, grow or lose soldiers, survive pressure waves, and see every answer change the run immediately.</p>
-          <div class="game-stats" aria-label="BrainMarshal gameplay highlights">
-            <span>Hero choices</span>
-            <span>Arithmetic gates</span>
-            <span>Squad growth</span>
-          </div>
+          <p class="lede">Steer into a math gate and answer its question. The soldiers you recruit will fight beside you at the next wave. Play in English or Hebrew.</p>
           <div class="actions">
             <a class="button primary" href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal">Install on Google Play</a>
             <a class="button secondary" href="https://apps.apple.com/app/id6809766309">Download on the App Store</a>
           </div>
         </div>
+        <figure class="hero-trailer gate-preview">
+          <div class="hero-trailer-screen">
+            <video id="hero-gameplay-video" controls playsinline preload="none"
+              width="660" height="1434" poster="assets/gameplay/brainmarshal-gate-112.jpg"
+              aria-label="Math gate gameplay preview" aria-describedby="hero-trailer-caption">
+              <source src="assets/gameplay/brainmarshal-gate-112.mp4" type="video/mp4">
+              <a href="assets/gameplay/brainmarshal-gate-112.mp4">Download the math gate clip</a>
+            </video>
+          </div>
+          <div class="gate-play-action">
+            <button class="hero-trailer-play" type="button" aria-controls="hero-gameplay-video" hidden>
+              <span class="hero-trailer-play-icon" aria-hidden="true"></span> Watch gameplay
+            </button>
+          </div>
+          <figcaption id="hero-trailer-caption">Thirteen seconds from preview build 112. Answering 5 × 6 grows the Forest Archer’s squad from five to fifteen.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="section alt" id="learning" aria-labelledby="learning-title">
       <div class="shell learning-grid">
         <div>
-          <h2 id="learning-title">A wrong answer is a chance to learn.</h2>
-          <p>In this fractions example, the game shows how to find the distance covered and subtract it from the total. The player can read the steps before going back to the run.</p>
-          <p>Practice multiplication, fractions, and other arithmetic topics in English or Hebrew.</p>
+          <h2 id="learning-title">What happens after a wrong answer?</h2>
+          <p>Your child has covered eight ninths of a 72 km route. How far is left?</p>
+          <p>After a mistake, the game works through the answer. One ninth is 8 km, so eight ninths is 64 km. That leaves 8 km to go. Your child can read the steps before resuming the run.</p>
         </div>
         <figure class="hero-trailer">
           <div class="hero-trailer-screen">
@@ -94,7 +91,7 @@
               <span class="hero-trailer-play-icon" aria-hidden="true"></span> Watch the fractions example
             </button>
           </div>
-          <figcaption id="fractions-caption">See the in-game explanation, then watch a correct answer recruit ten soldiers on a separate run.</figcaption>
+          <figcaption id="fractions-caption">From build 84. Watch the explanation, then see a correct answer recruit ten soldiers on a separate run.</figcaption>
         </figure>
       </div>
     </section>
@@ -102,45 +99,39 @@
     <section class="section proof-section" aria-labelledby="proof-title">
       <div class="shell">
         <div class="section-head">
-          <h2 id="proof-title">Inside BrainMarshal</h2>
-          <p>Explore the campaign, pick a hero, and see how math changes the fight. Select any screenshot to open it. Captured from internal build 84.</p>
+          <h2 id="proof-title">Inside the next update</h2>
+          <p>These five screenshots come from preview build 112. Open an image for a closer look.</p>
         </div>
         <div class="proof-grid gameplay-grid">
           <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/hero-selection.webp">
-              <img src="assets/screenshots/build-84/hero-selection.webp" alt="Commander in the character picker alongside Archer and Rocketeer" width="390" height="844" loading="lazy" decoding="async">
+            <a href="assets/screenshots/build-112/gate.webp">
+              <img src="assets/screenshots/build-112/gate.webp" alt="A five-soldier squad faces a gate asking for the answer to 5 × 6" width="660" height="1434" loading="lazy" decoding="async">
             </a>
-            <figcaption>Choose your hero</figcaption>
+            <figcaption>Solve 5 × 6</figcaption>
           </figure>
           <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/campaign-map.webp">
-              <img src="assets/screenshots/build-84/campaign-map.webp" alt="Campaign map connecting the countryside and city missions" width="390" height="844" loading="lazy" decoding="async">
+            <a href="assets/screenshots/build-112/recruits.webp">
+              <img src="assets/screenshots/build-112/recruits.webp" alt="Ten recruits join the Forest Archer, bringing the squad from five to fifteen" width="660" height="1434" loading="lazy" decoding="async">
             </a>
-            <figcaption>Follow the campaign</figcaption>
+            <figcaption>Grow the squad from 5 to 15</figcaption>
           </figure>
           <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/choose-gate.webp">
-              <img src="assets/screenshots/build-84/choose-gate.webp" alt="The Commander approaching two math gates with soldier rewards and losses" width="540" height="960" loading="lazy" decoding="async">
+            <a href="assets/screenshots/build-112/heroes.webp">
+              <img src="assets/screenshots/build-112/heroes.webp" alt="The Forest Archer and her bow above the four playable hero portraits" width="660" height="1434" loading="lazy" decoding="async">
             </a>
-            <figcaption>Choose your challenge</figcaption>
+            <figcaption>Meet the Forest Archer</figcaption>
           </figure>
           <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/fractions-feedback.webp">
-              <img src="assets/screenshots/build-84/fractions-feedback.webp" alt="A fraction question marking 16 wrong and explaining how to find 8 kilometres" width="540" height="960" loading="lazy" decoding="async">
+            <a href="assets/screenshots/build-112/city-boss.webp">
+              <img src="assets/screenshots/build-112/city-boss.webp" alt="A 32-soldier squad faces an armored mech in a city street" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>Learn from a mistake</figcaption>
+            <figcaption>Face the city boss</figcaption>
           </figure>
           <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/city-combat.webp">
-              <img src="assets/screenshots/build-84/city-combat.webp" alt="The Archer and squad attacking a wave in the city" width="540" height="960" loading="lazy" decoding="async">
+            <a href="assets/screenshots/build-112/result.webp">
+              <img src="assets/screenshots/build-112/result.webp" alt="The mission results show three stars and three correct answers out of three" width="390" height="844" loading="lazy" decoding="async">
             </a>
-            <figcaption>Fight through the city</figcaption>
-          </figure>
-          <figure class="proof-shot">
-            <a href="assets/screenshots/build-84/boss-encounter.webp">
-              <img src="assets/screenshots/build-84/boss-encounter.webp" alt="The Commander squad facing the War Mech in the countryside" width="390" height="844" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Face the final encounter</figcaption>
+            <figcaption>Review three correct answers</figcaption>
           </figure>
         </div>
       </div>
@@ -149,13 +140,13 @@
     <section class="section alt" id="game">
       <div class="shell">
         <div class="section-head">
-          <h2>What the game is</h2>
-          <p>A short-session arithmetic runner where the math is not hidden in a worksheet. It is the route, the risk, and the result.</p>
+          <h2>How to play</h2>
+          <p>Each gate shows how many soldiers you could gain or lose. Choose which challenge to take on the way to the boss.</p>
         </div>
         <div class="grid">
           <article class="card">
             <h3>Hero-led runs</h3>
-            <p>Pick Commander, Archer, or Rocketeer before the route. Each run starts with a clear role and a readable squad identity.</p>
+            <p>Choose who leads the squad before the run. Steer your hero toward the gate you want to take.</p>
           </article>
           <article class="card">
             <h3>Readable mobile math</h3>
@@ -204,10 +195,13 @@
   <script>
     const videos = document.querySelectorAll(".hero-trailer video");
     for (const video of videos) {
-      const playButton = video.parentElement.querySelector(".hero-trailer-play");
+      const playButton = video.closest("figure").querySelector(".hero-trailer-play");
       if (!playButton) continue;
       video.controls = false;
       playButton.hidden = false;
+      video.addEventListener("click", () => {
+        if (!playButton.hidden) playButton.click();
+      });
       playButton.addEventListener("click", async () => {
         video.controls = true;
         playButton.hidden = true;

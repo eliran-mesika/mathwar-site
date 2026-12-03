@@ -95,7 +95,7 @@ img {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(504px, 1.18fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   grid-template-areas: "title trailer" "details trailer";
   gap: 0 40px;
   align-items: start;
@@ -393,7 +393,6 @@ h1 {
 .gameplay-grid .proof-shot img {
   display: block;
   height: auto;
-  aspect-ratio: 9 / 19.5;
   object-fit: contain;
   object-position: top center;
 }
@@ -505,7 +504,7 @@ h1 {
 
   .hero-grid {
     grid-template-columns: 1fr;
-    grid-template-areas: "title" "trailer" "details";
+    grid-template-areas: "title" "details" "trailer";
     gap: 18px;
   }
 
@@ -583,7 +582,7 @@ h1 {
   }
 }
 
-.hero-title { grid-area: title; }
+.hero-title { grid-area: title; align-self: end; }
 .hero-details { grid-area: details; }
 
 .hero-trailer {
@@ -627,6 +626,31 @@ h1 {
   font-weight: 800;
 }
 
+.gate-preview {
+  width: min(100%, 15.25rem);
+  justify-self: center;
+}
+
+.gate-preview video {
+  aspect-ratio: 660 / 1434;
+  object-fit: contain;
+}
+
+.hero-trailer video:not([controls]) { cursor: pointer; }
+
+.gate-play-action:has(button[hidden]) { display: none; }
+
+.gate-play-action {
+  display: flex;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 8px;
+}
+
+.gate-play-action .hero-trailer-play:not([hidden]) {
+  position: static;
+}
+
 .hero-trailer-play:hover { background: #defaff; }
 .hero-trailer-play:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 
@@ -648,6 +672,10 @@ h1 {
 @media (max-width: 760px) { .nav { flex-wrap: wrap; gap: 16px; } .brand { font-size: 22px; } }
 
 /* Keep current game captures uncropped and directly inspectable. */
+.gameplay-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (min-width: 761px) and (max-width: 960px) {
+  .gameplay-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .gameplay-grid .proof-shot a { display: block; }
 .gameplay-grid .proof-shot a:focus-visible { outline: 3px solid var(--cyan); outline-offset: -3px; }
 .gameplay-grid .proof-shot figcaption { min-height: 0; padding: 12px 16px; }
