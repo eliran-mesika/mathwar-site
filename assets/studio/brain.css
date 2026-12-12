@@ -155,3 +155,18 @@ body:has(dialog[open]) {
   max-width: 68ch;
   margin-bottom: 16px;
 }
+.battle-screen {
+  display: block;
+  position: relative;
+  border-radius: 6px;
+}
+.battle-screen svg {
+  position: absolute;
+  inset-inline-end: 9px;
+  bottom: 9px;
+  width: 32px;
+  padding: 6px;
+  border-radius: 50%;
+  color: white;
+  background: #101117d9;
+}
