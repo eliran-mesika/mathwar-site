@@ -1,224 +1,384 @@
 <!doctype html>
 <html lang="he" dir="rtl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BrainMarshal – משחק ריצה וחשבון לאייפון, לאייפד ולאנדרואיד</title>
-  <meta name="description" content="בחרו שער, פתרו תרגיל והובילו את החוליה לקרב. משחקים ב־BrainMarshal בעברית ובאנגלית באייפון, באייפד ובאנדרואיד.">
-  <meta property="og:title" content="BrainMarshal – משחק ריצה וחשבון">
-  <meta property="og:description" content="בחרו שער, פתרו תרגיל והובילו את החוליה לקרב. משחקים ב־BrainMarshal בעברית ובאנגלית באייפון, באייפד ובאנדרואיד.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://brainmarshal.mesikalabs.com/he/">
-  <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/gameplay/brainmarshal-gate-112.jpg">
-  <meta property="og:image:alt" content="קשתית היער וחמישה חיילים מול השאלה כמה הם חמש כפול שש">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://brainmarshal.mesikalabs.com/he/">
-  <link rel="alternate" type="application/json" href="/version.json">
-  <link rel="icon" href="/assets/brainmarshal-app-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/brainmarshal-app-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=20261203gallery">
-  <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/">
-  <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/">
-  <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/">
-  <link rel="stylesheet" href="/assets/locale.css">
-</head>
-<body>
-  <header class="shell nav">
-    <a class="brand" href="./" aria-label="עמוד הבית של BrainMarshal">
-      <img src="/assets/brainmarshal-app-icon-192.png" alt="" width="192" height="192">
-      <span>BrainMarshal</span>
-    </a>
-    <nav class="links" aria-label="ניווט ראשי">
-      <a href="#download">הורדה</a>
-      <a href="#game">המשחק</a>
-      <a href="#gallery">גלריה</a>
-      <a href="#learning">למידה</a>
-      <a href="support/">תמיכה</a>
-      <a href="privacy/">פרטיות</a>
-      <a href="blog/">בלוג</a>
-    </nav>
-    <a class="language-switch" href="/" hreflang="en" lang="en" dir="ltr">English</a>
-  </header>
-
-  <main>
-    <section class="hero" id="gameplay">
-      <div class="shell hero-grid">
-        <div class="hero-title">
-          <p class="eyebrow">BrainMarshal · זמין באייפון, באייפד ובאנדרואיד</p>
-          <h1>כמה חיילים תגייסו בתשובה אחת?</h1>
-        </div>
-        <div class="hero-details">
-          <p class="lede">נווטו לשער חשבון ופתרו את התרגיל. החיילים שתגייסו יילחמו לצדכם בגל האויבים הבא. אפשר לשחק בעברית ובאנגלית.</p>
-          <div class="actions">
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal">התקנה מ־Google Play</a>
-            <a class="button secondary" href="https://apps.apple.com/il/app/brainmarshal-math-runner/id6809766309">הורדה מה־App Store</a>
-          </div>
-        </div>
-        <figure class="hero-trailer gate-preview">
-          <div class="hero-trailer-screen">
-            <video id="hero-gameplay-video" controls playsinline preload="none"
-              width="660" height="1434" poster="/assets/gameplay/brainmarshal-gate-112.jpg"
-              aria-label="הצצה לשער חשבון מתוך המשחק" aria-describedby="hero-trailer-caption">
-              <source src="/assets/gameplay/brainmarshal-gate-112.mp4" type="video/mp4">
-              <track kind="subtitles" src="/assets/gameplay/gate-112-he.vtt" srclang="he" label="עברית">
-              <a href="/assets/gameplay/brainmarshal-gate-112.mp4">הורדת הסרטון על שער החשבון</a>
-            </video>
-          </div>
-          <div class="gate-play-action">
-            <button class="hero-trailer-play" type="button" aria-controls="hero-gameplay-video" hidden>
-              <span class="hero-trailer-play-icon" aria-hidden="true"></span> צפו במשחק
-            </button>
-          </div>
-          <figcaption id="hero-trailer-caption">13 שניות מתוך גרסת בדיקה 112 לעדכון הבא. תשובה נכונה בשער הכפל מגדילה את החוליה של קשתית היער מחמישה חיילים לחמישה עשר.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section alt" id="learning" aria-labelledby="learning-title">
-      <div class="shell">
-        <div>
-          <h2 id="learning-title">מה קורה כשטועים בתרגיל?</h2>
-          <p>עברנו שמונה תשיעיות ממסלול שאורכו 72 ק״מ. כמה קילומטרים נשארו?</p>
-          <p>אחרי טעות, המשחק מציג את דרך הפתרון. תשיעית מהמסלול היא 8 ק״מ, ולכן שמונה תשיעיות הן 64 ק״מ. נשארו עוד 8 ק״מ. הילדים יכולים לקרוא את ההסבר בקצב שלהם לפני שחוזרים לריצה.</p>
-          <p><a href="#gameplay">לסרטון המשחק</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section proof-section" id="gallery" aria-labelledby="proof-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="proof-title">מבט לעדכון הבא</h2>
-          <p>צילומים מגרסה 112. בחרו תמונה לפתיחה בגודל מלא.</p>
-        </div>
-        <nav class="gallery-links" aria-label="ניווט בגלריה">
-          <a href="#campaign-map">מפת הקמפיין</a>
-          <a href="#heroes">כל ארבע הדמויות</a>
-          <a href="#war-mech">הבוס של שלב 2</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="/assets/studio/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      media="(max-width:760px)"
+      rel="preload"
+      href="/assets/studio/archer.avif"
+      as="image"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="/assets/studio/studio.css" />
+    <link rel="stylesheet" href="/assets/studio/moment.css" />
+    <link rel="stylesheet" href="/assets/studio/brain.css" />
+    <link rel="preload" href="/assets/studio/rubik-he.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/studio/rubik-body.woff2" as="font" type="font/woff2" crossorigin />
+    <title>BrainMarshal – משחק ריצה וחשבון לאייפון, לאייפד ולאנדרואיד</title>
+    <meta
+      name="description"
+      content="בחרו שער, פתרו תרגיל והובילו את החוליה לקרב. משחקים ב־BrainMarshal בעברית ובאנגלית באייפון, באייפד ובאנדרואיד."
+    />
+    <meta property="og:title" content="BrainMarshal – משחק ריצה וחשבון" />
+    <meta
+      property="og:description"
+      content="בחרו שער, פתרו תרגיל והובילו את החוליה לקרב. משחקים ב־BrainMarshal בעברית ובאנגלית באייפון, באייפד ובאנדרואיד."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://brainmarshal.mesikalabs.com/he/" />
+    <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/studio/gate-134.jpg" />
+    <meta property="og:image:alt" content="קשתית היער והחוליה שלה מול השאלה כמה הם חמש כפול שש" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://brainmarshal.mesikalabs.com/he/" />
+    <link rel="alternate" type="application/json" href="/version.json" />
+    <link rel="icon" href="/assets/studio/brain.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/assets/brainmarshal-app-icon.png" />
+    <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/" />
+    <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/" />
+    <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/" />
+  </head>
+  <body data-game="brain">
+    <a class="skip" href="#content">דילוג לתוכן</a>
+    <header class="top">
+      <div class="bar wrap">
+        <a class="brand" dir="ltr" href="https://mesikalabs.com/he/"
+          ><svg viewBox="0 0 160 100" aria-hidden="true">
+            <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+            <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+            <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+          >MesikaLabs</a
+        >
+        <nav class="nav" aria-label="ניווט ראשי">
+          <a href="https://mesikalabs.com/he/#games">משחקים</a><a class="wide" href="#gallery">גלריה</a
+          ><a class="wide" href="/he/blog/">בלוג</a><a class="wide" href="/he/support/">תמיכה</a
+          ><a class="locale" href="/" hreflang="en" lang="en"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" />
+              <path d="M2 12h20" /></svg
+            >English</a
+          >
         </nav>
-        <div class="proof-grid gameplay-grid">
-          <figure class="proof-shot" id="math-gate">
-            <a href="/assets/screenshots/build-112/gate.webp">
-              <img src="/assets/screenshots/build-112/gate.webp" alt="בשער החשבון מופיע התרגיל חמש כפול שש" width="660" height="1434" loading="lazy" decoding="async">
-            </a>
-            <figcaption>פותרים 5×6 בשער הכפל</figcaption>
-          </figure>
-          <figure class="proof-shot" id="campaign-map">
-            <a href="/assets/screenshots/build-112/campaign.webp">
-              <img src="/assets/screenshots/build-112/campaign.webp" alt="מפת הקמפיין מציגה את אזור הכפר, רחובות העיר והבסיס הצבאי" width="390" height="844" loading="lazy" decoding="async">
-            </a>
-            <figcaption>מהכפר לרחובות העיר ולבסיס הצבאי</figcaption>
-          </figure>
-          <figure class="proof-shot" id="war-mech">
-            <a href="/assets/screenshots/build-112/war-mech.webp">
-              <img src="/assets/screenshots/build-112/war-mech.webp" alt="שומר המצור האדום מול החוליה בדרך הכפרית" width="390" height="844" loading="lazy" decoding="async">
-            </a>
-            <figcaption>שומר המצור בשלב 2</figcaption>
-          </figure>
-        </div>
-        <h3 class="roster-heading" id="heroes">ארבע דמויות לבחירה</h3>
-        <ul class="hero-roster" aria-labelledby="heroes" role="list">
-          <li>
-            <img src="/assets/screenshots/build-112/hero-commander.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>מפקד השדה</span>
-          </li>
-          <li>
-            <img src="/assets/screenshots/build-112/hero-archer.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>קשתית היער</span>
-          </li>
-          <li>
-            <img src="/assets/screenshots/build-112/hero-rocketeer.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>לוחם הרקטות</span>
-          </li>
-          <li>
-            <img src="/assets/screenshots/build-112/hero-vanguard.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>לוחמת החלוץ</span>
-          </li>
-        </ul>
       </div>
-    </section>
-
-    <section class="section alt" id="game">
-      <div class="shell">
-        <div class="section-head">
-          <h2>איך משחקים</h2>
-          <p>על כל שער רואים כמה חיילים אפשר לגייס או לאבד. בוחרים איזה אתגר לקחת בדרך לקרב מול הבוס.</p>
+    </header>
+    <main id="content">
+      <section class="feature" id="gameplay" aria-labelledby="hero-title">
+        <div class="wrap spread">
+          <div class="intro">
+            <h1 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark">
+              Brain<span>Marshal</span>
+            </h1>
+            <p class="hook">תשובה נכונה. <span>עוד עשרה קשתים.</span></p>
+          </div>
+          <picture class="portrait"
+            ><source media="(min-width:761px)" srcset="/assets/studio/archer-lg.avif" />
+            <img
+              fetchpriority="high"
+              src="/assets/studio/archer.avif"
+              width="360"
+              height="422"
+              alt="קשתית היער במסך בחירת הגיבורים"
+          /></picture>
+          <ol class="frames" aria-label="שלושה רגעים בריצה אחת">
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/solve-lg.avif" />
+                <img
+                  src="/assets/studio/solve.avif"
+                  width="252"
+                  height="148"
+                  alt="חמש כפול שש וארבע תשובות לבחירה" /></picture
+              ><span><b aria-hidden="true">01</b><bdi dir="ltr">5 × 6 = ?</bdi></span>
+            </li>
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/ranks-lg.avif" />
+                <img
+                  src="/assets/studio/ranks.avif"
+                  width="252"
+                  height="192"
+                  alt="קשתים מצטרפים לחוליה" /></picture
+              ><span><b aria-hidden="true">02</b>מ־11 ל־21</span>
+            </li>
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/wave-lg.avif" />
+                <img
+                  src="/assets/studio/wave.avif"
+                  width="252"
+                  height="147"
+                  alt="אויבים נושאי מגינים מתקרבים לחוליה" /></picture
+              ><span><b aria-hidden="true">03</b>גל ראשון</span>
+            </li>
+          </ol>
+          <div class="conversion">
+            <p class="platform">לאייפון, לאייפד ולאנדרואיד</p>
+            <div class="actions">
+              <a
+                class="cta"
+                data-store="ios"
+                aria-label="הורדה מה־App Store"
+                href="https://apps.apple.com/il/app/brainmarshal-math-runner/id6809766309"
+                ><svg
+                  class=""
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke="none"
+                    fill="currentColor"
+                    d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+                  /></svg
+                ><bdi>App Store</bdi></a
+              ><a
+                class="cta alt"
+                data-store="android"
+                aria-label="הורדה מ־Google Play"
+                href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal"
+                ><svg
+                  class=""
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path stroke-width="1.75" d="M4 2.4v19.2L21 12 4 2.4ZM5 3l11 12M5 21 16 9" /></svg
+                ><bdi>Google Play</bdi></a
+              >
+            </div>
+            <a class="watch" href="/assets/studio/archer-134-he.mp4" data-demo
+              ><svg
+                class=""
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path fill="currentColor" d="M6 3v18l14-9Z" /></svg
+              >צפו במשחק · 10 שניות</a
+            >
+          </div>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>מובילים את החוליה</h3>
-            <p>לפני הריצה בוחרים מי יוביל את החוליה. במהלך הריצה מנווטים את הגיבור לעבר השער שרוצים לעבור בו.</p>
-          </article>
-          <article class="card">
-            <h3>תרגילים קריאים בנייד</h3>
-            <p>בוחרים נושא לתרגול ופותרים תרגילים שמוצגים בצורה ברורה. התשובות משנות את גודל החוליה לפני הקרב הבא.</p>
-          </article>
-          <article class="card">
-            <h3>שלבים שעולים בקושי</h3>
-            <p>בהמשך מגיעים ליותר שערים, גלי אויבים, בחירות נשק וקרבות סיום. בחירה טובה עוזרת לנצח, ועדיין צריך לשחק היטב.</p>
-          </article>
+      </section>
+      <section id="game" class="band wrap run">
+        <div>
+          <img
+            class="example"
+            src="/assets/studio/choice-he.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2>בוחרים שער</h2>
+          <p>גוררים ימינה או שמאלה. על כל שער רואים כמה לוחמים אפשר לגייס וכמה עלולים לאבד.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="download" aria-labelledby="release-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="release-title">הורדת BrainMarshal</h2>
+        <div id="learning">
+          <img
+            class="example"
+            src="/assets/studio/solved-he.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2 id="learning-title">בוחרים 30</h2>
+          <p>
+            השער הקשה מעניק 9 או 10 לוחמים. בריצה הזאת בוחרים 30 בתרגיל <bdi>5 × 6</bdi> והחוליה גדלה מ־11
+            ל־21. תשובה שגויה עולה בשלושה לוחמים.
+          </p>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>אנדרואיד</h3>
-            <p>BrainMarshal זמין ב־Google Play למכשירי אנדרואיד תואמים.</p>
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal">התקנה מ־Google Play</a>
-          </article>
-          <article class="card">
-            <h3>אייפון ואייפד</h3>
-            <p>BrainMarshal זמין ב־App Store למכשירי אייפון ואייפד תואמים.</p>
-            <a class="button primary" href="https://apps.apple.com/il/app/brainmarshal-math-runner/id6809766309">הורדה מה־App Store</a>
-          </article>
+        <div>
+          <img
+            class="example"
+            src="/assets/studio/rush-he.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2>שוברים את המגינים</h2>
+          <p>התשובה הנכונה מפעילה גם יכולת לשבירת מגינים. מכוונים את קשתית היער מול גל האויבים הראשון.</p>
         </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="shell footer-grid">
-      <span>© 2026 MesikaLabs</span>
-      <nav class="links" aria-label="ניווט תחתון">
-        <a href="support/">תמיכה</a>
-        <a href="privacy/">פרטיות</a>
-        <a href="terms/">תנאי שימוש</a>
+      </section>
+      <details class="wrap practice">
+        <summary>מה קורה כשעונים תשובה שגויה?</summary>
+        <p>
+          אפשר לקרוא הסבר לפני שממשיכים בריצה. לדוגמה, אם עברתם שמונה תשיעיות ממסלול של 72 ק״מ, נשארה תשיעית
+          אחת. מחלקים 72 ב־9 ונשארים 8 ק״מ.
+        </p>
+      </details>
+      <section class="band" id="gallery">
+        <div class="wrap">
+          <h2 id="proof-title">בתוך המשחק</h2>
+          <p>אפשר להגדיל כל תמונה. המשחק זמין בעברית ובאנגלית.</p>
+          <div class="gallery">
+            <article id="math-gate">
+              <a href="/assets/studio/gate-he.webp"
+                ><img
+                  src="/assets/studio/gate-he-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>שער החשבון</h3></a
+              >
+              <p>ארבע תשובות, בחירה אחת.</p>
+            </article>
+            <article id="heroes">
+              <a href="/assets/studio/roster-he.webp"
+                ><img
+                  src="/assets/studio/roster-he-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>בחירת גיבור</h3></a
+              >
+              <p>קשתית היער פוגעת בכמה אויבים בשורה אחת.</p>
+            </article>
+            <article id="campaign-map">
+              <a href="/assets/studio/map-he.webp"
+                ><img
+                  src="/assets/studio/map-he-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>מפת המסע</h3></a
+              >
+              <p>מתקדמים מהכפר אל רחובות העיר.</p>
+            </article>
+            <article id="war-mech">
+              <a href="/assets/studio/warden.webp"
+                ><img
+                  src="/assets/studio/warden-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>שומר המצור</h3></a
+              >
+              <p>פוגשים את הבוס של שלב 2.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="download" class="band wrap end">
+        <h2 id="release-title">הורדת BrainMarshal</h2>
+        <div class="actions">
+          <a
+            class="cta"
+            data-store="ios"
+            aria-label="הורדה מה־App Store"
+            href="https://apps.apple.com/il/app/brainmarshal-math-runner/id6809766309"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                stroke="none"
+                fill="currentColor"
+                d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+              /></svg
+            ><bdi>App Store</bdi></a
+          ><a
+            class="cta alt"
+            data-store="android"
+            aria-label="הורדה מ־Google Play"
+            href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path stroke-width="1.75" d="M4 2.4v19.2L21 12 4 2.4ZM5 3l11 12M5 21 16 9" /></svg
+            ><bdi>Google Play</bdi></a
+          >
+        </div>
+      </section>
+      <dialog id="player" aria-labelledby="clip-title">
+        <form method="dialog"><strong id="clip-title">BrainMarshal</strong><button>סגירה</button></form>
+        <video
+          id="hero-gameplay-video"
+          controls
+          playsinline
+          preload="none"
+          aria-describedby="hero-trailer-caption"
+        ></video>
+        <p id="hero-trailer-caption">
+          חמש כפול שש הם שלושים. עשרה קשתים מצטרפים לפני הגל הראשון. סרטון ללא קול מגרסת iOS מספר 134.
+        </p>
+        <a hidden data-fallback href="/assets/studio/archer-134-he.mp4">פתיחת הסרטון</a>
+      </dialog>
+    </main>
+    <footer class="wrap foot">
+      <a class="brand" dir="ltr" href="https://mesikalabs.com/he/"
+        ><svg viewBox="0 0 160 100" aria-hidden="true">
+          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+          <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+        >MesikaLabs</a
+      >
+      <nav aria-label="קישורים נוספים">
+        <a href="https://mesikalabs.com/he/#games">משחקים</a
+        ><a href="https://mesikalabs.com/he/#apps">אפליקציות</a><a href="/he/support/">תמיכה</a
+        ><a href="/he/privacy/">פרטיות</a><a href="/he/terms/">תנאים</a>
       </nav>
-    </div>
-  </footer>
-  <script>
-    const videos = document.querySelectorAll(".hero-trailer video");
-    for (const video of videos) {
-      const playButton = video.closest("figure").querySelector(".hero-trailer-play");
-      if (!playButton) continue;
-      video.controls = false;
-      playButton.hidden = false;
-      video.addEventListener("click", () => {
-        if (!playButton.hidden) playButton.click();
-      });
-      playButton.addEventListener("click", async () => {
-        video.controls = true;
-        playButton.hidden = true;
-        video.focus();
-        try {
-          await video.play();
-        } catch {
-          // Native controls remain available if playback is blocked.
-        }
-      });
-      video.addEventListener("play", () => {
-        for (const other of videos) {
-          if (other !== video && !other.paused) other.pause();
-        }
-      });
-    }
-  </script>
-</body>
+    </footer>
+    <script defer src="/assets/studio/clip.js"></script>
+  </body>
 </html>

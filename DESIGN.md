@@ -1,16 +1,7 @@
-# BrainMarshal Site Design Contract
+# BrainMarshal
 
-- Follow the shared MesikaLabs public-site family language in `/Users/eliranmesika/Projects/MesikaLabs/mesikalabs-site/docs/design-language-system.md` for typography, legal-page chrome, spacing, accessibility, and compliance posture.
-- Keep this repo website-only. Do not modify the game source, prototype captures, or generated gameplay images from this site repo.
-- Visual direction: playful tactical learning, with bright primary accents, readable math/game proof, and direct in-development language.
-- Use the BrainMarshal icon for favicon, Apple touch icon, brand marks, and compact navigation.
-- Use web-sized icon and gameplay derivatives for public page delivery. Keep full-resolution source captures in the repo, but do not load them into compact UI slots.
-- Navigation should expose App, Blog, Support, Privacy, and Terms where context allows. Homepage may also include Game and Learning anchors.
-- Keep all public claims aligned with development state. BrainMarshal is in development unless the main app repo and Apple state prove public release.
-- Screenshots and gameplay captures should stay inspectable and clearly marked as prototype/current proof when relevant.
-- Blog copy may be funny and direct, but must not promise curriculum replacement, tutoring, multiplayer, accounts, or App Store availability before those are true.
-- Use `support@mesikalabs.com` for BrainMarshal support until a dedicated address exists, `privacy@mesikalabs.com` for privacy, and `legal@mesikalabs.com` for legal.
+The title, original Forest Archer selection art and three crops tell the same story as the MesikaLabs homepage. Use the local copies of studio.css and moment.css for the shared header, fonts, spacing and gameplay spread. Keep the game name LTR, mirror the layout in Hebrew and never mirror the captures. The Anton subset covers the uppercase game titles and step numerals.
 
-- Use BrainMarshal consistently in public copy and metadata. Keep the existing HTTPS domain until a deliberate DNS migration. Current game captures lead the homepage; archived gameplay and blog imagery must be labelled as earlier development.
+Show the calculation, actual change in squad count and first wave in reading order. Preserve the distinction between the gate's base reward, the displayed range and the actual result. Keep captions outside the game. Show the two direct store links on the first screen. Load the silent clip on request only, with native controls and a keyboard exit. Link each gallery item to the larger screen.
 
-- Screenshot direction approved on 2026-09-15: show clean, full game screens with no promotional text, extra backgrounds, or decorative frames baked into the image. Training selection leads; campaign map and hero selection follow. Preserve the full portrait aspect ratio. Use concise external captions and optimized WebP derivatives linking to the original PNGs.
+Preserve the campaign, gallery, learning, download, heroes and boss anchors as well as support, blog, policy and metadata routes. Public status is per platform. Verify again before changing any offer. Do not use internal shop imagery to promote 1.0.4.

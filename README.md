@@ -2,7 +2,7 @@
 
 Static public site for BrainMarshal. The canonical domain is `brainmarshal.mesikalabs.com`, including support/privacy/terms links. GitHub Pages publishes the main branch root. Cloudflare redirects the legacy `mathwar.mesikalabs.com` hostname to the canonical domain while preserving paths and query strings.
 
-This repository owns the website. Do not edit the legacy `MathWar/docs` website copy. Local checkout: `/Users/eliranmesika/Projects/MesikaLabs/mathwar-site`.
+This repository owns the website. Do not edit the legacy `MathWar/docs` website copy.
 
 ## Validation
 
@@ -15,6 +15,10 @@ MesikaLabs AdMob account on 2026-10-16. The store developer website must point t
 the canonical domain above. Publishing this file does not mean AdMob has crawled
 it or approved either app; verify those statuses separately in AdMob.
 
-BrainMarshal 1.0 (2), bundle `com.mesikalabs.brainmarshal`, Apple ID `6809766309`, was resubmitted on 2026-09-15 at 17:55 local with six clean screenshots per device. App Store Connect confirmed Waiting for Review, submission `d8d67618-c546-48b6-90bb-648a5faf8dca`. This is not approval or public availability.
+## Landing pages
 
-The homepage shows current training selection, campaign map, hero selection, question, boss and gate screenshots. Full original iPhone PNGs are preserved in `assets/screenshots/2026-09-15/source/`; the page serves 600px WebP derivatives. Historic blog imagery remains historical.
+GitHub Pages publishes main at the repository root. With .nojekyll the checked-in static tree is the deployable output. Serve the root with the command above. No package install or cross-repository build is needed. Verify / and /he/ and the pages below before rollout. Public store availability must be checked again before publishing.
+
+Check /he/blog/, /blog/, /version.json and both localized support and policy routes. The CTA targets are Apple ID 6809766309 and Play package com.mesikalabs.brainmarshal. Retain old media URLs for existing links. The 10-second clips use the 134 iOS assets.
+
+Shared CSS and local font licenses are in assets/studio. Compare the shared studio.css with its counterparts before a family-wide change. The static HTML owns its own navigation. There is no remote include.

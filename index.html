@@ -1,223 +1,387 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BrainMarshal | Math Runner for iPhone, iPad and Android</title>
-  <meta name="description" content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android.">
-  <meta property="og:title" content="BrainMarshal - Arcade Math Runner">
-  <meta property="og:description" content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://brainmarshal.mesikalabs.com/">
-  <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/gameplay/brainmarshal-gate-112.jpg">
-  <meta property="og:image:alt" content="The Forest Archer’s squad of five faces a 5 × 6 math gate">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://brainmarshal.mesikalabs.com/">
-  <link rel="alternate" type="application/json" href="version.json">
-  <link rel="icon" href="assets/brainmarshal-app-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/brainmarshal-app-icon.png">
-  <link rel="stylesheet" href="assets/site.css?v=20261203gallery">
-  <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/">
-  <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/">
-  <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/">
-  <link rel="stylesheet" href="/assets/locale.css">
-</head>
-<body>
-  <header class="shell nav">
-    <a class="brand" href="./" aria-label="BrainMarshal home">
-      <img src="assets/brainmarshal-app-icon-192.png" alt="" width="192" height="192">
-      <span>BrainMarshal</span>
-    </a>
-    <nav class="links" aria-label="Primary navigation">
-      <a href="#download">Download</a>
-      <a href="#game">Game</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#learning">Learning</a>
-      <a href="support/">Support</a>
-      <a href="privacy/">Privacy</a>
-      <a href="blog/">Blog</a>
-    </nav>
-    <a class="language-switch" href="/he/" hreflang="he" lang="he" dir="rtl">עברית</a>
-  </header>
-
-  <main>
-    <section class="hero" id="gameplay">
-      <div class="shell hero-grid">
-        <div class="hero-title">
-          <p class="eyebrow">BrainMarshal · Available on iPhone, iPad, and Android</p>
-          <h1>One answer can grow your squad.</h1>
-        </div>
-        <div class="hero-details">
-          <p class="lede">Steer into a math gate and answer its question. The soldiers you recruit will fight beside you at the next wave. Play in English or Hebrew.</p>
-          <div class="actions">
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal">Install on Google Play</a>
-            <a class="button secondary" href="https://apps.apple.com/app/id6809766309">Download on the App Store</a>
-          </div>
-        </div>
-        <figure class="hero-trailer gate-preview">
-          <div class="hero-trailer-screen">
-            <video id="hero-gameplay-video" controls playsinline preload="none"
-              width="660" height="1434" poster="assets/gameplay/brainmarshal-gate-112.jpg"
-              aria-label="Math gate gameplay preview" aria-describedby="hero-trailer-caption">
-              <source src="assets/gameplay/brainmarshal-gate-112.mp4" type="video/mp4">
-              <a href="assets/gameplay/brainmarshal-gate-112.mp4">Download the math gate clip</a>
-            </video>
-          </div>
-          <div class="gate-play-action">
-            <button class="hero-trailer-play" type="button" aria-controls="hero-gameplay-video" hidden>
-              <span class="hero-trailer-play-icon" aria-hidden="true"></span> Watch gameplay
-            </button>
-          </div>
-          <figcaption id="hero-trailer-caption">Thirteen seconds from preview build 112. Answering 5 × 6 grows the Forest Archer’s squad from five to fifteen.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section alt" id="learning" aria-labelledby="learning-title">
-      <div class="shell">
-        <div>
-          <h2 id="learning-title">What happens after a wrong answer?</h2>
-          <p>Your child has covered eight ninths of a 72 km route. How far is left?</p>
-          <p>After a mistake, the game works through the answer. One ninth is 8 km, so eight ninths is 64 km. That leaves 8 km to go. Your child can read the steps before resuming the run.</p>
-          <p><a href="#gameplay">Watch the gameplay clip</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section proof-section" id="gallery" aria-labelledby="proof-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="proof-title">Inside the next update</h2>
-          <p>Captured in preview build 112. Select a screenshot to open it at full size.</p>
-        </div>
-        <nav class="gallery-links" aria-label="Gallery sections">
-          <a href="#campaign-map">Campaign map</a>
-          <a href="#heroes">All four heroes</a>
-          <a href="#war-mech">Level 2 boss</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href="/assets/studio/anton.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      media="(max-width:760px)"
+      rel="preload"
+      href="/assets/studio/archer.avif"
+      as="image"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="/assets/studio/studio.css" />
+    <link rel="stylesheet" href="/assets/studio/moment.css" />
+    <link rel="stylesheet" href="/assets/studio/brain.css" />
+    <title>BrainMarshal | Math Runner for iPhone, iPad and Android</title>
+    <meta
+      name="description"
+      content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android."
+    />
+    <meta property="og:title" content="BrainMarshal - Arcade Math Runner" />
+    <meta
+      property="og:description"
+      content="Pick a math gate, solve the challenge and take your squad into battle. Play BrainMarshal in English or Hebrew on iPhone, iPad and Android."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://brainmarshal.mesikalabs.com/" />
+    <meta property="og:image" content="https://brainmarshal.mesikalabs.com/assets/studio/gate-134.jpg" />
+    <meta property="og:image:alt" content="The Forest Archer’s squad of eleven faces a 5 × 6 math gate" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://brainmarshal.mesikalabs.com/" />
+    <link rel="alternate" type="application/json" href="version.json" />
+    <link rel="icon" href="/assets/studio/brain.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="assets/brainmarshal-app-icon.png" />
+    <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/" />
+    <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/" />
+    <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/" />
+  </head>
+  <body data-game="brain">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="top">
+      <div class="bar wrap">
+        <a class="brand" dir="ltr" href="https://mesikalabs.com/"
+          ><svg viewBox="0 0 160 100" aria-hidden="true">
+            <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+            <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+            <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+          >MesikaLabs</a
+        >
+        <nav class="nav" aria-label="Main">
+          <a href="https://mesikalabs.com/#games">Games</a><a class="wide" href="#gallery">Gallery</a
+          ><a class="wide" href="/blog/">Blog</a><a class="wide" href="/support/">Support</a
+          ><a class="locale" href="/he/" hreflang="he" lang="he"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <ellipse cx="12" cy="12" rx="4" ry="10" />
+              <path d="M2 12h20" /></svg
+            >עברית</a
+          >
         </nav>
-        <div class="proof-grid gameplay-grid">
-          <figure class="proof-shot" id="math-gate">
-            <a href="assets/screenshots/build-112/gate.webp">
-              <img src="assets/screenshots/build-112/gate.webp" alt="A math gate asks for the answer to 5 × 6" width="660" height="1434" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Solve 5 × 6 at the multiplication gate</figcaption>
-          </figure>
-          <figure class="proof-shot" id="campaign-map">
-            <a href="assets/screenshots/build-112/campaign.webp">
-              <img src="assets/screenshots/build-112/campaign.webp" alt="The campaign map shows the countryside, city streets and military base" width="390" height="844" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Follow the map from the countryside to the city and military base</figcaption>
-          </figure>
-          <figure class="proof-shot" id="war-mech">
-            <a href="assets/screenshots/build-112/war-mech.webp">
-              <img src="assets/screenshots/build-112/war-mech.webp" alt="The red Siege Warden faces the squad on the forest road" width="390" height="844" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Face the Siege Warden in Level 2</figcaption>
-          </figure>
-        </div>
-        <h3 class="roster-heading" id="heroes">Four playable heroes</h3>
-        <ul class="hero-roster" aria-labelledby="heroes" role="list">
-          <li>
-            <img src="assets/screenshots/build-112/hero-commander.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>Field Commander</span>
-          </li>
-          <li>
-            <img src="assets/screenshots/build-112/hero-archer.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>Forest Archer</span>
-          </li>
-          <li>
-            <img src="assets/screenshots/build-112/hero-rocketeer.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>Ember Rocketeer</span>
-          </li>
-          <li>
-            <img src="assets/screenshots/build-112/hero-vanguard.webp" alt="" width="420" height="525" loading="lazy" decoding="async">
-            <span>Vanguard</span>
-          </li>
-        </ul>
       </div>
-    </section>
-
-    <section class="section alt" id="game">
-      <div class="shell">
-        <div class="section-head">
-          <h2>How to play</h2>
-          <p>Each gate shows how many soldiers you could gain or lose. Choose which challenge to take on the way to the boss.</p>
+    </header>
+    <main id="content">
+      <section class="feature" id="gameplay" aria-labelledby="hero-title">
+        <div class="wrap spread">
+          <div class="intro">
+            <h1 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark">
+              Brain<span>Marshal</span>
+            </h1>
+            <p class="hook">One answer. <span>Ten more archers.</span></p>
+          </div>
+          <picture class="portrait"
+            ><source media="(min-width:761px)" srcset="/assets/studio/archer-lg.avif" />
+            <img
+              fetchpriority="high"
+              src="/assets/studio/archer.avif"
+              width="360"
+              height="422"
+              alt="Forest Archer from the hero selection screen"
+          /></picture>
+          <ol class="frames" aria-label="One run in three moments">
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/solve-lg.avif" />
+                <img
+                  src="/assets/studio/solve.avif"
+                  width="252"
+                  height="148"
+                  alt="5 × 6 with four possible answers" /></picture
+              ><span><b aria-hidden="true">01</b><bdi dir="ltr">5 × 6 = ?</bdi></span>
+            </li>
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/ranks-lg.avif" />
+                <img
+                  src="/assets/studio/ranks.avif"
+                  width="252"
+                  height="192"
+                  alt="New archers join the squad" /></picture
+              ><span><b aria-hidden="true">02</b>11 to 21</span>
+            </li>
+            <li>
+              <picture class="still"
+                ><source media="(min-width:761px)" srcset="/assets/studio/wave-lg.avif" />
+                <img
+                  src="/assets/studio/wave.avif"
+                  width="252"
+                  height="147"
+                  alt="Enemies with shields meet the archers" /></picture
+              ><span><b aria-hidden="true">03</b>First wave</span>
+            </li>
+          </ol>
+          <div class="conversion">
+            <p class="platform">iPhone, iPad &amp; Android</p>
+            <div class="actions">
+              <a
+                class="cta"
+                data-store="ios"
+                aria-label="Download on the App Store"
+                href="https://apps.apple.com/app/id6809766309"
+                ><svg
+                  class=""
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke="none"
+                    fill="currentColor"
+                    d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+                  /></svg
+                ><bdi>App Store</bdi></a
+              ><a
+                class="cta alt"
+                data-store="android"
+                aria-label="Get it on Google Play"
+                href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal"
+                ><svg
+                  class=""
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path stroke-width="1.75" d="M4 2.4v19.2L21 12 4 2.4ZM5 3l11 12M5 21 16 9" /></svg
+                ><bdi>Google Play</bdi></a
+              >
+            </div>
+            <a class="watch" href="/assets/studio/archer-134-en.mp4" data-demo
+              ><svg
+                class=""
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path fill="currentColor" d="M6 3v18l14-9Z" /></svg
+              >Watch gameplay · 10s</a
+            >
+          </div>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>Hero-led runs</h3>
-            <p>Choose who leads the squad before the run. Steer your hero toward the gate you want to take.</p>
-          </article>
-          <article class="card">
-            <h3>Readable mobile math</h3>
-            <p>Choose a training route, then answer clearly framed questions. Correct and incorrect answers change the squad before the next fight.</p>
-          </article>
-          <article class="card">
-            <h3>Progressive levels</h3>
-            <p>Routes get harder with more gates, waves, weapon choices, and final encounters while the good path stays winnable without becoming automatic.</p>
-          </article>
+      </section>
+      <section id="game" class="band wrap run">
+        <div>
+          <img
+            class="example"
+            src="/assets/studio/choice-en.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2>Pick a gate</h2>
+          <p>
+            Drag left or right to choose a challenge. Check how many recruits you can gain or lose before you
+            commit.
+          </p>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="download" aria-labelledby="release-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="release-title">Get BrainMarshal</h2>
+        <div id="learning">
+          <img
+            class="example"
+            src="/assets/studio/solved-en.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2 id="learning-title">Choose 30</h2>
+          <p>
+            The hard gate offers 9 or 10 recruits. In this run, 5 × 6 = 30 adds 10, taking the squad from 11
+            to 21. A miss costs three.
+          </p>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>Android</h3>
-            <p>BrainMarshal is available on Google Play for supported Android devices.</p>
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal">Install on Google Play</a>
-          </article>
-          <article class="card">
-            <h3>iPhone and iPad</h3>
-            <p>BrainMarshal is available on the App Store for supported iPhone and iPad devices.</p>
-            <a class="button primary" href="https://apps.apple.com/app/id6809766309">Download on the App Store</a>
-          </article>
+        <div>
+          <img
+            class="example"
+            src="/assets/studio/rush-en.webp"
+            width="468"
+            height="206"
+            alt=""
+            loading="lazy"
+          />
+          <h2>Break their shields</h2>
+          <p>
+            That answer also readies a shield breaker. Steer the Forest Archer as her squad fires into the
+            first wave.
+          </p>
         </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="shell footer-grid">
-      <span>© 2026 MesikaLabs</span>
-      <nav class="links" aria-label="Footer navigation">
-        <a href="support/">Support</a>
-        <a href="privacy/">Privacy</a>
-        <a href="terms/">Terms</a>
+      </section>
+      <details class="wrap practice">
+        <summary>What happens after a wrong answer?</summary>
+        <p>
+          Read the explanation before you resume the run. For example, if you’ve covered eight ninths of a 72
+          km route, one ninth remains. Divide 72 by 9 and you have 8 km left.
+        </p>
+      </details>
+      <section class="band" id="gallery">
+        <div class="wrap">
+          <h2 id="proof-title">Inside BrainMarshal</h2>
+          <p>Open any screen for a closer look. Play in English or Hebrew.</p>
+          <div class="gallery">
+            <article id="math-gate">
+              <a href="/assets/studio/gate-en.webp"
+                ><img
+                  src="/assets/studio/gate-en-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>Math gate</h3></a
+              >
+              <p>Four answers, one choice.</p>
+            </article>
+            <article id="heroes">
+              <a href="/assets/studio/roster-en.webp"
+                ><img
+                  src="/assets/studio/roster-en-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>Choose your hero</h3></a
+              >
+              <p>The Forest Archer can hit several enemies in a line.</p>
+            </article>
+            <article id="campaign-map">
+              <a href="/assets/studio/map-en.webp"
+                ><img
+                  src="/assets/studio/map-en-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>Campaign map</h3></a
+              >
+              <p>Follow the road from the countryside to the city.</p>
+            </article>
+            <article id="war-mech">
+              <a href="/assets/studio/warden.webp"
+                ><img
+                  src="/assets/studio/warden-sm.webp"
+                  loading="lazy"
+                  decoding="async"
+                  width="294"
+                  height="638"
+                  alt=""
+                />
+                <h3>Siege Warden</h3></a
+              >
+              <p>Meet the boss of Level 2.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="download" class="band wrap end">
+        <h2 id="release-title">Get BrainMarshal</h2>
+        <div class="actions">
+          <a
+            class="cta"
+            data-store="ios"
+            aria-label="Download on the App Store"
+            href="https://apps.apple.com/app/id6809766309"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                stroke="none"
+                fill="currentColor"
+                d="M17 1c.1 2.1-1.7 4.7-4.4 4.7C12.6 3.5 14.4 1.2 17 1Zm3.8 16.2c-.5 1.6-2.7 5.4-4.8 5.4-1.2 0-2.1-.8-3.6-.8s-2.5.8-3.7.8C6.1 22.6 3 16.8 3 12.5c0-4 2.5-6.5 5.6-6.5 1.6 0 2.9 1 3.9 1 1.1 0 2.6-1.1 4.4-1.1 1.7 0 3.1.8 4 2.1-4.1 2.4-3.9 7.3-.1 9.2Z"
+              /></svg
+            ><bdi>App Store</bdi></a
+          ><a
+            class="cta alt"
+            data-store="android"
+            aria-label="Get it on Google Play"
+            href="https://play.google.com/store/apps/details?id=com.mesikalabs.brainmarshal"
+            ><svg
+              class=""
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path stroke-width="1.75" d="M4 2.4v19.2L21 12 4 2.4ZM5 3l11 12M5 21 16 9" /></svg
+            ><bdi>Google Play</bdi></a
+          >
+        </div>
+      </section>
+      <dialog id="player" aria-labelledby="clip-title">
+        <form method="dialog"><strong id="clip-title">BrainMarshal</strong><button>Close</button></form>
+        <video
+          id="hero-gameplay-video"
+          controls
+          playsinline
+          preload="none"
+          aria-describedby="hero-trailer-caption"
+        ></video>
+        <p id="hero-trailer-caption">
+          5 × 6 = 30. Ten archers join the squad before the first wave. Silent gameplay, iOS build 134.
+        </p>
+        <a hidden data-fallback href="/assets/studio/archer-134-en.mp4">Open the clip</a>
+      </dialog>
+    </main>
+    <footer class="wrap foot">
+      <a class="brand" dir="ltr" href="https://mesikalabs.com/"
+        ><svg viewBox="0 0 160 100" aria-hidden="true">
+          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+          <path fill="#fffdf6" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+        >MesikaLabs</a
+      >
+      <nav aria-label="More links">
+        <a href="https://mesikalabs.com/#games">Games</a><a href="https://mesikalabs.com/#apps">Apps</a
+        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
       </nav>
-    </div>
-  </footer>
-  <script>
-    const videos = document.querySelectorAll(".hero-trailer video");
-    for (const video of videos) {
-      const playButton = video.closest("figure").querySelector(".hero-trailer-play");
-      if (!playButton) continue;
-      video.controls = false;
-      playButton.hidden = false;
-      video.addEventListener("click", () => {
-        if (!playButton.hidden) playButton.click();
-      });
-      playButton.addEventListener("click", async () => {
-        video.controls = true;
-        playButton.hidden = true;
-        video.focus();
-        try {
-          await video.play();
-        } catch {
-          // Native controls remain available if playback is blocked.
-        }
-      });
-      video.addEventListener("play", () => {
-        for (const other of videos) {
-          if (other !== video && !other.paused) other.pause();
-        }
-      });
-    }
-  </script>
-</body>
+    </footer>
+    <script defer src="/assets/studio/clip.js"></script>
+  </body>
 </html>

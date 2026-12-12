@@ -1,0 +1,157 @@
+.run {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+}
+.run h2 {
+  font-size: 28px;
+  margin-bottom: 13px;
+  letter-spacing: -0.02em;
+}
+.run p {
+  font-size: 17px;
+}
+.watch svg {
+  color: var(--accent);
+  width: 19px;
+}
+#gallery {
+  background: var(--sheet);
+}
+#gallery h2 {
+  margin-bottom: 12px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4%;
+  margin-top: 34px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+.gallery a {
+  display: block;
+  text-decoration: none;
+}
+.gallery h3 {
+  font-size: 21px;
+  margin-block: 18px 7px;
+}
+.gallery small {
+  display: block;
+  color: var(--soft);
+  margin-top: 8px;
+}
+.gallery a:hover img {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+dialog {
+  background: var(--ink);
+  color: var(--white);
+  max-width: min(94vw, 440px);
+  border: 1px solid var(--line);
+  padding: 12px 16px 16px;
+  border-radius: 12px;
+}
+dialog::backdrop {
+  background: #050610e8;
+}
+dialog video {
+  max-width: 100%;
+  height: min(70dvh, 760px);
+  margin: auto;
+}
+dialog form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 9px;
+}
+dialog button {
+  padding: 8px 12px;
+  min-height: 44px;
+  border-radius: 5px;
+  border: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 750;
+}
+dialog p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 960px) {
+  .gallery {
+    gap: 18px;
+  }
+  .run h2 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 760px) {
+  .run {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .run h2 {
+    margin-bottom: 6px;
+  }
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 32px;
+  }
+  .gallery h3 {
+    font-size: 18px;
+  }
+  .gallery p {
+    font-size: 15px;
+  }
+  .end {
+    gap: 18px;
+  }
+}
+.example {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 19px;
+}
+.run {
+  padding-block: 54px;
+}
+@media (max-width: 760px) {
+  .run {
+    padding-block: 36px;
+  }
+  .example {
+    margin-bottom: 15px;
+  }
+}
+
+.practice {
+  border-top: 1px solid var(--line);
+  padding-block: 13px;
+  margin-bottom: 20px;
+}
+.practice summary {
+  cursor: pointer;
+  padding-block: 12px;
+  color: var(--accent);
+  font-weight: 750;
+}
+.practice p {
+  max-width: 68ch;
+  margin-bottom: 16px;
+}
