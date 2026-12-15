@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="/assets/studio/studio.css" />
     <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
     <link rel="stylesheet" href="/assets/studio/brain.css" />
+    <link rel="stylesheet" href="/assets/studio/skins.css" />
     <title>BrainMarshal | Math Runner for iPhone, iPad and Android</title>
     <meta
       name="description"
@@ -49,7 +50,8 @@
           >MesikaLabs</a
         >
         <nav class="nav" aria-label="Main">
-          <a href="https://mesikalabs.com/#games">Games</a><a class="wide" href="#gallery">Gallery</a
+          <a href="https://mesikalabs.com/#games">Games</a><a href="#skins">Skins</a>
+          <a class="wide" href="#gallery">Gallery</a
           ><a class="wide" href="/blog/">Blog</a><a class="wide" href="/support/">Support</a
           ><a class="locale" href="/he/" hreflang="he" lang="he"
             ><svg
@@ -392,6 +394,56 @@
           <span class="announcement" role="status" aria-atomic="true"></span>
         </div>
       </section>
+      <section id="skins" aria-labelledby="skin-title" lang="en-US">
+        <div class="wrap">
+          <div class="skin-header">
+            <strong>Next update preview</strong>
+            <select hidden>
+              <option value="en-US" lang="en">English</option>
+              <option value="he" lang="he">עברית</option>
+              <option value="es-419" lang="es">Español</option>
+              <option value="pt-BR" lang="pt-BR">Português</option>
+              <option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+          <h2 id="skin-title">Four heroes, four new looks</h2>
+          <p>Pick a hero to see their new skin in the shop.</p>
+          <div class="skin-grid">
+            <a class="skin archer" href="/assets/skins/en-US/aurora.webp">
+              <img src="/assets/skins/archer.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>Forest Archer</span>
+              <strong>Aurora</strong>
+            </a>
+            <a class="skin commander" href="/assets/skins/en-US/myth.webp">
+              <img src="/assets/skins/commander.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>Field Commander</span>
+              <strong>Myth</strong>
+            </a>
+            <a class="skin vanguard" href="/assets/skins/en-US/glacier.webp">
+              <img src="/assets/skins/vanguard.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>Vanguard</span>
+              <strong>Glacier</strong>
+            </a>
+            <a class="skin rocketeer" href="/assets/skins/en-US/solar.webp">
+              <img src="/assets/skins/rocketeer.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>Ember Rocketeer</span>
+              <strong>Solar</strong>
+            </a>
+          </div>
+          <dialog aria-labelledby="skin-caption">
+            <form method="dialog">
+              <strong id="skin-caption" aria-live="polite"></strong>
+              <button autofocus>×</button>
+            </form>
+            <img alt="" />
+            <div class="skin-controls">
+              <button type="button">‹</button>
+              <small></small>
+              <button type="button">›</button>
+            </div>
+          </dialog>
+        </div>
+      </section>
       <section id="game" class="band wrap run">
         <div>
           <img
@@ -601,5 +653,6 @@
     </footer>
     <script defer src="/assets/studio/clip.js?v=2"></script>
     <script defer src="/assets/studio/showcase.js"></script>
+    <script defer src="/assets/studio/skins.js"></script>
   </body>
 </html>

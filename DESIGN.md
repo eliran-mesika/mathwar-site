@@ -9,3 +9,7 @@ Preserve the campaign, gallery, learning, download, heroes and boss anchors as w
 ## Hero switcher
 
 Keep the four playable heroes from build 134 in manual rotation, starting with Forest Archer. The matching three-beat sequence, selection gallery, 10-second clip and full boss encounter follow the chosen hero. The close-up below the spread is the Orchard Harvester entrance later in level one. Do not use isolated back views for the guide. Preserve both store links per hero and keep alternate slides in templates until interaction. Use the same local showcase.js and moment.css as the hub. Test drag, touch, arrow keys, reduced motion and video switching in EN and HE.
+
+## Next update preview
+
+Keep #skins separate from the current download and gameplay offers until both stores ship the update. Use the original portraits in MathWar at tools/hero_atelier/recruit_art and the matching 04, 06, 08 and 10 shop captures in store_metadata/brainmarshal-146/Apple for each language. The portraits introduce the heroes. The full captures show the actual skins with example balances. Preserve their aspect ratio, writing direction and content. Load full captures only on request. The gallery language can be linked independently, for example /?skins=pt-BR#skins.

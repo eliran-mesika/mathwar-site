@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="/assets/studio/studio.css" />
     <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
     <link rel="stylesheet" href="/assets/studio/brain.css" />
+    <link rel="stylesheet" href="/assets/studio/skins.css" />
     <link rel="preload" href="/assets/studio/rubik-he.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/studio/rubik-body.woff2" as="font" type="font/woff2" crossorigin />
     <title>BrainMarshal – משחק ריצה וחשבון לאייפון, לאייפד ולאנדרואיד</title>
@@ -51,7 +52,8 @@
           >MesikaLabs</a
         >
         <nav class="nav" aria-label="ניווט ראשי">
-          <a href="https://mesikalabs.com/he/#games">משחקים</a><a class="wide" href="#gallery">גלריה</a
+          <a href="https://mesikalabs.com/he/#games">משחקים</a><a href="#skins">סקינים</a>
+          <a class="wide" href="#gallery">גלריה</a
           ><a class="wide" href="/he/blog/">בלוג</a><a class="wide" href="/he/support/">תמיכה</a
           ><a class="locale" href="/" hreflang="en" lang="en"
             ><svg
@@ -394,6 +396,56 @@
           <span class="announcement" role="status" aria-atomic="true"></span>
         </div>
       </section>
+      <section id="skins" aria-labelledby="skin-title" lang="he">
+        <div class="wrap">
+          <div class="skin-header">
+            <strong>הצצה לעדכון הבא</strong>
+            <select hidden>
+              <option value="en-US" lang="en">English</option>
+              <option value="he" lang="he">עברית</option>
+              <option value="es-419" lang="es">Español</option>
+              <option value="pt-BR" lang="pt-BR">Português</option>
+              <option value="ar" lang="ar">العربية</option>
+            </select>
+          </div>
+          <h2 id="skin-title">ארבעה גיבורים, ארבעה סקינים</h2>
+          <p>בחרו גיבור כדי לראות את הסקין החדש שלו בחנות המשחק.</p>
+          <div class="skin-grid">
+            <a class="skin archer" href="/assets/skins/he/aurora.webp">
+              <img src="/assets/skins/archer.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>קשתית היער</span>
+              <strong>זוהר</strong>
+            </a>
+            <a class="skin commander" href="/assets/skins/he/myth.webp">
+              <img src="/assets/skins/commander.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>מפקד השדה</span>
+              <strong>אגדה</strong>
+            </a>
+            <a class="skin vanguard" href="/assets/skins/he/glacier.webp">
+              <img src="/assets/skins/vanguard.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>לוחמת החלוץ</span>
+              <strong>קרחון</strong>
+            </a>
+            <a class="skin rocketeer" href="/assets/skins/he/solar.webp">
+              <img src="/assets/skins/rocketeer.webp" alt="" width="768" height="960" loading="lazy" />
+              <span>לוחם הרקטות</span>
+              <strong>שמש</strong>
+            </a>
+          </div>
+          <dialog aria-labelledby="skin-caption">
+            <form method="dialog">
+              <strong id="skin-caption" aria-live="polite"></strong>
+              <button autofocus>×</button>
+            </form>
+            <img alt="" />
+            <div class="skin-controls">
+              <button type="button">‹</button>
+              <small></small>
+              <button type="button">›</button>
+            </div>
+          </dialog>
+        </div>
+      </section>
       <section id="game" class="band wrap run">
         <div>
           <img
@@ -595,5 +647,6 @@
     </footer>
     <script defer src="/assets/studio/clip.js?v=2"></script>
     <script defer src="/assets/studio/showcase.js"></script>
+    <script defer src="/assets/studio/skins.js"></script>
   </body>
 </html>
