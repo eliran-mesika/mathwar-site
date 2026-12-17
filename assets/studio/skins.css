@@ -88,7 +88,7 @@
   content: "";
   z-index: -1;
   padding: 0;
-  background: linear-gradient(transparent 40%, #080b1626 51%, #080b16e6 82%, #080b16);
+  background: linear-gradient(transparent 35%, #080b1666 50%, #080b16e6 69%, #080b16);
 }
 .skin::after {
   content: "+";
