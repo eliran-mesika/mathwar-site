@@ -42,6 +42,7 @@
     <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/" />
     <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/" />
     <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/" />
+    <link rel="stylesheet" href="/assets/accessibility.css">
   </head>
   <body data-game="brain">
     <a class="skip" href="#content">Skip to content</a>
@@ -79,15 +80,16 @@
         </nav>
       </div>
     </header>
-    <main id="content">
+    <main id="content" tabindex="-1">
+      <h1 class="site-title">BrainMarshal</h1>
       <section class="showcase" id="gameplay" aria-label="Choose a BrainMarshal hero">
         <div class="feature" data-name="Forest Archer">
           <div class="wrap spread">
             <div class="intro">
               <p class="cast-name">Forest Archer</p>
-              <h1 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark">
+              <h2 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark">
                 Brain<span>Marshal</span>
-              </h1>
+              </h2>
               <p class="hook">One answer. <span>Ten more archers.</span></p>
             </div>
             <picture class="portrait"
@@ -438,13 +440,13 @@
           <dialog aria-labelledby="skin-caption">
             <form method="dialog">
               <strong id="skin-caption" aria-live="polite"></strong>
-              <button autofocus>×</button>
+              <button autofocus><span aria-hidden="true">×</span></button>
             </form>
             <img alt="" />
             <div class="skin-controls">
-              <button type="button">‹</button>
+              <button type="button"><span aria-hidden="true">‹</span></button>
               <small></small>
-              <button type="button">›</button>
+              <button type="button"><span aria-hidden="true">›</span></button>
             </div>
           </dialog>
         </div>
@@ -653,7 +655,7 @@
       >
       <nav aria-label="More links">
         <a href="https://mesikalabs.com/#games">Games</a><a href="https://mesikalabs.com/#apps">Apps</a
-        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
+        ><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a> <a class="access-link" href="/accessibility/">Accessibility statement</a>
       </nav>
     </footer>
     <script defer src="/assets/studio/clip.js?v=2"></script>
