@@ -16,7 +16,7 @@
   gap: 8px;
 }
 .skin-header strong {
-  font-size: 15px;
+  font-size: 0.9375rem;
   text-transform: uppercase;
   display: flex;
   align-items: center;
@@ -37,7 +37,7 @@
   border: 1px solid #666978;
   border-radius: 8px;
   font: inherit;
-  font-size: 15px;
+  font-size: 0.9375rem;
   padding-inline: 10px;
   cursor: pointer;
 }
@@ -100,17 +100,17 @@
   width: 1.4em;
   height: 1.4em;
   background: #090c19da;
-  font-size: 22px;
+  font-size: 1.375rem;
   border-radius: 50%;
 }
 .skin span {
-  font-size: clamp(14px, 1.3vw, 20px);
+  font-size: clamp(0.875rem, calc(1.3vw * var(--text-scale, 1)), 1.25rem);
   font-weight: 700;
   text-shadow: 0 1px 5px #000;
 }
 .skin strong {
   color: var(--tint);
-  font-size: clamp(24px, 2.55vw, 38px);
+  font-size: clamp(1.5rem, calc(2.55vw * var(--text-scale, 1)), 2.375rem);
 }
 .skin:hover::after,
 .skin:focus-visible::after,
@@ -135,7 +135,7 @@
   height: 44px;
   background: var(--sheet);
   color: var(--white);
-  font: 27px/1 system-ui;
+  font: 1.6875rem/1 system-ui;
   padding: 0;
 }
 .skin-controls {
@@ -155,10 +155,18 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     margin-top: 20px;
   }
-  .skin-header strong { font-size: 13px; }
-  .skin-header select { font-size: 14px; }
-  .skin::after { font-size: 18px; }
+  .skin-header strong { font-size: 0.8125rem; }
+  .skin-header select { font-size: 0.875rem; }
+  .skin::after { font-size: 1.125rem; }
 }
 @media (max-width: 430px) {
   .top .nav a[href$="#games"] { display: none; }
 }
+
+[data-enlarged] .skin-header { flex-wrap: wrap; }
+[data-enlarged] .skin-header select { max-width: 100%; }
+[data-enlarged] .skin-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+[data-enlarged] .skin { aspect-ratio: auto; padding-top: 85%; }
+[data-enlarged] .skin :is(span, strong) { background: #101117; }
+#skins button svg { margin: auto; }
+#skins:dir(rtl) .skin-controls svg { transform: scaleX(-1); }

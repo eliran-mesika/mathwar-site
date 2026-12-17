@@ -11,10 +11,10 @@
       as="image"
       fetchpriority="high"
     />
-    <link rel="stylesheet" href="/assets/studio/studio.css" />
-    <link rel="stylesheet" href="/assets/studio/moment.css?v=2" />
-    <link rel="stylesheet" href="/assets/studio/brain.css" />
-    <link rel="stylesheet" href="/assets/studio/skins.css" />
+    <link rel="stylesheet" href="/assets/studio/studio.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/moment.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/brain.css?v=3" />
+    <link rel="stylesheet" href="/assets/studio/skins.css?v=3" />
     <link rel="preload" href="/assets/studio/rubik-he.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/studio/rubik-body.woff2" as="font" type="font/woff2" crossorigin />
     <title>BrainMarshal – משחק ריצה וחשבון לאייפון, לאייפד ולאנדרואיד</title>
@@ -44,7 +44,8 @@
     <link rel="alternate" hreflang="en" href="https://brainmarshal.mesikalabs.com/" />
     <link rel="alternate" hreflang="he" href="https://brainmarshal.mesikalabs.com/he/" />
     <link rel="alternate" hreflang="x-default" href="https://brainmarshal.mesikalabs.com/" />
-    <link rel="stylesheet" href="/assets/accessibility.css">
+    <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+    <script defer src="/assets/preferences.js"></script>
   </head>
   <body data-game="brain">
     <a class="skip" href="#content">דילוג לתוכן</a>
@@ -79,7 +80,11 @@
               <path d="M2 12h20" /></svg
             >English</a
           >
-        </nav>
+          <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          נגישות
+        </button>
+      </nav>
       </div>
     </header>
     <main id="content" tabindex="-1">
@@ -89,9 +94,7 @@
           <div class="wrap spread">
             <div class="intro">
               <p class="cast-name">קשתית היער</p>
-              <h2 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark">
-                Brain<span>Marshal</span>
-              </h2>
+              <h2 id="hero-title" dir="ltr" lang="en" aria-label="BrainMarshal" class="wordmark"><span class="spoken">BrainMarshal</span><span aria-hidden="true" class="visual">Brain<span>Marshal</span></span></h2>
               <p class="hook">תשובה נכונה. <span>עוד עשרה קשתים.</span></p>
             </div>
             <picture class="portrait"
@@ -213,9 +216,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">מפקד השדה</p>
-                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal">
-                  Brain<span>Marshal</span>
-                </h2>
+                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal"><span class="spoken">BrainMarshal</span><span aria-hidden="true" class="visual">Brain<span>Marshal</span></span></h2>
                 <p class="hook">קחו פיקוד. <span>הובילו 21 לוחמים.</span></p>
               </div>
               <picture class="portrait"
@@ -268,9 +269,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">לוחמת החלוץ</p>
-                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal">
-                  Brain<span>Marshal</span>
-                </h2>
+                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal"><span class="spoken">BrainMarshal</span><span aria-hidden="true" class="visual">Brain<span>Marshal</span></span></h2>
                 <p class="hook">מגן למעלה. <span>קדימה לקרב.</span></p>
               </div>
               <picture class="portrait"
@@ -323,9 +322,7 @@
             <div class="wrap spread">
               <div class="intro">
                 <p class="cast-name">לוחם הרקטות</p>
-                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal">
-                  Brain<span>Marshal</span>
-                </h2>
+                <h2 class="wordmark" dir="ltr" lang="en" aria-label="BrainMarshal"><span class="spoken">BrainMarshal</span><span aria-hidden="true" class="visual">Brain<span>Marshal</span></span></h2>
                 <p class="hook">תשובה נכונה. <span>עוד עשרה לצוות.</span></p>
               </div>
               <picture class="portrait"
@@ -403,6 +400,15 @@
           <span class="announcement" role="status" aria-atomic="true"></span>
         </div>
       </section>
+      <details class="wrap clip-list">
+        <summary>סרטוני משחק ללא קול ותיאורים</summary>
+        <ul>
+          <li><a href="/assets/studio/archer-134-he.mp4">קשתית היער</a> — <span>בחירה בתשובה 30 לתרגיל <bdi dir="ltr">5 × 6</bdi> מגדילה את החוליה מ־11 ל־21 לקראת הקרב בגל האויבים הראשון.</span></li>
+          <li><a href="/assets/studio/commander-134-he.mp4">מפקד השדה</a> — <span>בחירה בתשובה 30 לתרגיל <bdi dir="ltr">5 × 6</bdi> מגדילה את החוליה מ־11 ל־21 לקראת הקרב בגל האויבים הראשון.</span></li>
+          <li><a href="/assets/studio/vanguard-134-he.mp4">לוחמת החלוץ</a> — <span>בחירה בתשובה 30 לתרגיל <bdi dir="ltr">5 × 6</bdi> מגדילה את החוליה מ־11 ל־21 לקראת הקרב בגל האויבים הראשון.</span></li>
+          <li><a href="/assets/studio/rocketeer-134-he.mp4">לוחם הרקטות</a> — <span>בחירה בתשובה 30 לתרגיל <bdi dir="ltr">5 × 6</bdi> מגדילה את החוליה מ־11 ל־21 לקראת הקרב בגל האויבים הראשון.</span></li>
+        </ul>
+      </details>
       <section id="skins" aria-labelledby="skin-title" lang="he">
         <div class="wrap">
           <div class="skin-header">
@@ -439,16 +445,16 @@
               <strong>שמש</strong>
             </a>
           </div>
-          <dialog aria-labelledby="skin-caption">
+          <dialog aria-labelledby="skin-caption" aria-describedby="skin-note">
             <form method="dialog">
               <strong id="skin-caption" aria-live="polite"></strong>
-              <button autofocus><span aria-hidden="true">×</span></button>
+              <button autofocus><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
             </form>
             <img alt="" />
             <div class="skin-controls">
-              <button type="button"><span aria-hidden="true">‹</span></button>
-              <small></small>
-              <button type="button"><span aria-hidden="true">›</span></button>
+              <button type="button"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
+              <small id="skin-note"></small>
+              <button type="button"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
             </div>
           </dialog>
         </div>
@@ -623,10 +629,11 @@
           >
         </div>
       </section>
-      <dialog id="player" aria-labelledby="clip-title">
+      <dialog id="player" aria-labelledby="clip-title" aria-describedby="hero-trailer-caption">
         <form method="dialog"><strong id="clip-title">BrainMarshal</strong><button>סגירה</button></form>
         <video
           id="hero-gameplay-video"
+          aria-labelledby="clip-title"
           controls
           playsinline
           preload="none"
@@ -652,8 +659,8 @@
         ><a href="/he/privacy/">פרטיות</a><a href="/he/terms/">תנאים</a> <a class="access-link" href="/he/accessibility/">הצהרת נגישות</a>
       </nav>
     </footer>
-    <script defer src="/assets/studio/clip.js?v=2"></script>
-    <script defer src="/assets/studio/showcase.js"></script>
-    <script defer src="/assets/studio/skins.js"></script>
+    <script defer src="/assets/studio/clip.js?v=3"></script>
+    <script defer src="/assets/studio/showcase.js?v=3"></script>
+    <script defer src="/assets/studio/skins.js?v=3"></script>
   </body>
 </html>
